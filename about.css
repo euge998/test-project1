@@ -1,0 +1,49 @@
+body{
+    font-family: 'Gill Sans';
+    background-color: slateblue;
+}  
+  
+.container{
+    margin: 0;
+    padding: 0;
+    background-color: slatebl;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.page{
+    font-size: 1.5rem;
+}
+
+.images{
+    max-width: 100%;
+    margin-left: 20px;
+    margin-right: 4rem;
+}
+
+.nice-1{
+    margin-right: 20px;
+    margin-left: 40px;
+
+}
+
+.nice-2{
+    margin-left: 100px;
+    
+}
+
+.about::after{
+    content: "";
+    background: violet;
+    width: 80px;
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    margin-top: 35px;
+
+}

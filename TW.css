@@ -1,0 +1,44 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}  
+.animated-text{
+    font-size: 3em;
+    animation: scrolling 2s infinite,Cypress;
+    font-family: 'Lucida Sans', sans-serif;
+}
+body{
+    background-image:url(img.webp) ;
+    background-size: cover;
+    object-fit: cover;
+}
+@keyframes swinging{
+    0%{
+        transform: translateX(0) rotate(0);
+    }
+    10%{
+        transform: translateX(5px) rotate(5px);
+    }
+    20%{
+        transform: translateX(-5px) rotate(2px);
+    }
+    30%{
+        transform: translateX(5px) rotate(4px);
+   }
+   40%{
+      transform: translateX(-5px) rotate(0);
+   }
+50%{
+    transform: translateX(0) rotate(0);
+}
+}
+@keyframes scrolling{
+    0%{
+        letter-spacing: 2em;
+    }
+    100%{
+        letter-spacing: normal;
+    }
+}
